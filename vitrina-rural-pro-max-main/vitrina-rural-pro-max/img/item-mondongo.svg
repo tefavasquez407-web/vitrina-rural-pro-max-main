@@ -1,0 +1,32 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="90" x2="1460" y2="920" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#30463A"/>
+      <stop offset="1" stop-color="#1A1812"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#000000" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" rx="44" fill="url(#bg)"/>
+  <circle cx="1330" cy="160" r="170" fill="#F2C66D" fill-opacity="0.1"/>
+  <circle cx="250" cy="830" r="220" fill="#E08A47" fill-opacity="0.1"/>
+  <g filter="url(#shadow)">
+    <rect x="120" y="120" width="1360" height="760" rx="44" fill="#221F19" fill-opacity="0.68" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  </g>
+  <text x="180" y="210" fill="#FFF7EF" font-family="Cormorant Garamond, Georgia, serif" font-size="56" font-weight="700">Mondongo antioqueño</text>
+  <text x="180" y="252" fill="#D7C2B4" font-family="Manrope, Arial, sans-serif" font-size="22" letter-spacing="3">RECETA DE ALMUERZO</text>
+  <g transform="translate(860 500)" filter="url(#shadow)">
+    <circle r="244" fill="#FFF7EF" fill-opacity="0.08"/>
+    <circle r="208" fill="#FFF7EF" fill-opacity="0.92"/>
+    <circle r="164" fill="#F2E4CE"/>
+    <path d="M-138 54C-138 -6 -86 -54 -16 -54C56 -54 114 -5 114 54C114 113 56 160 -16 160C-86 160 -138 114 -138 54Z" fill="#7C9B80"/>
+    <path d="M-102 34C-102 -6 -68 -36 -16 -36C37 -36 70 -6 70 34C70 72 37 102 -16 102C-68 102 -102 72 -102 34Z" fill="#E7D8BE"/>
+    <rect x="-20" y="-150" width="40" height="90" rx="20" fill="#F2C66D"/>
+    <path d="M4 -150C4 -180 40 -180 40 -150C40 -124 12 -118 12 -92" stroke="#F2C66D" stroke-width="18" stroke-linecap="round"/>
+    <path d="M-64 -148C-64 -178 -28 -178 -28 -148C-28 -124 -56 -118 -56 -92" stroke="#F2C66D" stroke-width="18" stroke-linecap="round"/>
+    <path d="M18 -48C42 -40 54 -18 54 6" stroke="#8A5B37" stroke-width="14" stroke-linecap="round"/>
+  </g>
+  <text x="180" y="790" fill="#FFF7EF" font-family="Cormorant Garamond, Georgia, serif" font-size="54" font-weight="700">Cocción lenta</text>
+  <text x="180" y="840" fill="#D7C2B4" font-family="Manrope, Arial, sans-serif" font-size="22">Textura suave, aroma profundo y un aire de cocina tradicional bien cuidada.</text>
+</svg>

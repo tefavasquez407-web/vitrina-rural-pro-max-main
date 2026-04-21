@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Mesa Antioqueña: restaurante de cocina típica paisa con una presentación moderna, menús filtrables y reservas en línea."
+  />
+  <meta name="theme-color" content="#1e120d" />
+  <title>Mesa Antioqueña | Cocina típica de Antioquia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a href="#inicio" class="brand">
+        <span class="brand__mark">MA</span>
+        <div>
+          <strong>Mesa Antioqueña</strong>
+          <small>Cocina paisa de autor</small>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="mainNav">
+        <a href="#inicio">Inicio</a>
+        <a href="#menu">Menú</a>
+        <a href="#historia">Historia</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#reservas">Reservas</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero__content">
+          <span class="badge">Cocina paisa contemporánea</span>
+          <h1>Sabores de Antioquia servidos con técnica, calidez y presencia premium.</h1>
+          <p>
+            Diseñamos una experiencia gastronómica seria y elegante, pensada para destacar los platos
+            típicos de Antioquia con una identidad visual moderna, cálida y totalmente profesional.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#reservas" class="btn btn--primary">Reservar mesa</a>
+            <a href="#menu" class="btn btn--ghost">Ver menú</a>
+          </div>
+
+          <ul class="hero__features">
+            <li>Bandeja paisa, mondongo y sancocho</li>
+            <li>Ingredientes frescos y presentación cuidada</li>
+            <li>Reservas para familias, empresas y celebraciones</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual">
+          <article class="showcase-card glass">
+            <img src="img/hero-restaurant.svg" alt="Mesa Antioqueña con una presentación de platos típicos">
+            <div class="showcase-card__content">
+              <span class="eyebrow">Plato insignia</span>
+              <h2>Bandeja paisa de la casa</h2>
+              <p>Fríjoles suaves, chicharrón crocante, arepa fresca y una presentación que se siente de alta cocina.</p>
+            </div>
+          </article>
+
+          <div class="hero-stats glass">
+            <article>
+              <strong id="statDishes">0</strong>
+              <span>Platos destacados</span>
+            </article>
+            <article>
+              <strong id="statCategories">0</strong>
+              <span>Categorías</span>
+            </article>
+            <article>
+              <strong id="statReservations">0</strong>
+              <span>Reservas semanales</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="menu">
+        <div class="section__header">
+          <div>
+            <span class="eyebrow">Menú destacado</span>
+            <h2>Platos típicos de Antioquia con una presentación de alto nivel</h2>
+            <p>Explora el menú, filtra por categoría y encuentra desde clásicos paisas hasta postres memorables.</p>
+          </div>
+          <div class="search-panel glass">
+            <label for="searchInput" class="visually-hidden">Buscar platos</label>
+            <input type="search" id="searchInput" placeholder="Buscar por plato, ingrediente o estilo..." />
+            <select id="categoryFilter" aria-label="Filtrar por categoría">
+              <option value="all">Todo el menú</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="chips" id="chipContainer"></div>
+        <div class="cards-grid" id="cardsGrid"></div>
+        <p class="empty-state hidden" id="emptyState">No se encontraron platos con esa búsqueda.</p>
+      </section>
+
+      <section class="section section--accent" id="historia">
+        <div class="section__header">
+          <div>
+            <span class="eyebrow">Nuestra propuesta</span>
+            <h2>Una marca gastronómica con tradición, diseño y consistencia</h2>
+            <p>
+              Esta experiencia visual fue pensada para transmitir confianza, apetito y una sensación de restaurante real,
+              con una pieza de marca sólida, creíble y lista para presentar.
+            </p>
+          </div>
+        </div>
+
+        <div class="metrics-grid">
+          <article class="metric glass">
+            <span>Años de tradición</span>
+            <strong data-counter="18">0</strong>
+            <p>Un relato visual sólido que conecta cocina paisa, herencia cultural y una marca con personalidad.</p>
+          </article>
+          <article class="metric glass">
+            <span>Platos en carta</span>
+            <strong data-counter="24">0</strong>
+            <p>Contenido suficiente para mostrar variedad, jerarquía de menú y lógica de filtros en la interfaz.</p>
+          </article>
+          <article class="metric glass">
+            <span>Ingredientes locales</span>
+            <strong data-counter="36">0</strong>
+            <p>El sistema de tarjetas y textos está preparado para hablar de calidad, origen y frescura.</p>
+          </article>
+          <article class="metric glass">
+            <span>Reservas semanales</span>
+            <strong data-counter="28">0</strong>
+            <p>Una métrica útil para reforzar la sensación de restaurante en operación y con demanda real.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="experiencia">
+        <div class="section__header">
+          <div>
+            <span class="eyebrow">Experiencia de la casa</span>
+            <h2>Momentos pensados para almuerzos, cenas y celebraciones</h2>
+            <p>La propuesta no solo vende platos: también comunica el tipo de experiencia que vive el cliente.</p>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline__item">
+            <span class="timeline__date">Diario</span>
+            <div>
+              <h3>Almuerzos ejecutivos paisas</h3>
+              <p>Menú equilibrado, servicio ágil y una presentación que eleva el almuerzo cotidiano.</p>
+            </div>
+          </article>
+          <article class="timeline__item">
+            <span class="timeline__date">Viernes</span>
+            <div>
+              <h3>Noches de café y postre</h3>
+              <p>Una experiencia más íntima para cerrar la semana con bebidas calientes y dulces tradicionales.</p>
+            </div>
+          </article>
+          <article class="timeline__item">
+            <span class="timeline__date">Domingo</span>
+            <div>
+              <h3>Sancocho, familia y música</h3>
+              <p>Un ambiente cálido para compartir mesa larga, tradición y una tarde con sabor antioqueño.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="reservas">
+        <div class="contact-layout">
+          <div>
+            <span class="eyebrow">Reservas y atención</span>
+            <h2>Reserva tu mesa con una experiencia pensada para impresionar</h2>
+            <p>
+              Usa el formulario para solicitar una mesa, coordinar un almuerzo de empresa o planear una celebración
+              con identidad paisa y una presencia visual impecable.
+            </p>
+            <ul class="contact-points">
+              <li>Confirmación rápida y mensaje claro para el cliente.</li>
+              <li>Perfecto para reservas familiares, eventos y reuniones corporativas.</li>
+              <li>Validación en JavaScript para practicar formularios profesionales.</li>
+            </ul>
+          </div>
+
+          <form class="contact-form glass" id="contactForm" novalidate>
+            <div class="form-row">
+              <label for="name">Nombre completo</label>
+              <input type="text" id="name" name="name" placeholder="Escribe tu nombre" />
+              <small class="error" id="errorName"></small>
+            </div>
+
+            <div class="form-row">
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" name="email" placeholder="nombre@correo.com" />
+              <small class="error" id="errorEmail"></small>
+            </div>
+
+            <div class="form-row two-columns">
+              <div>
+                <label for="phone">Teléfono</label>
+                <input type="tel" id="phone" name="phone" placeholder="3001234567" />
+                <small class="error" id="errorPhone"></small>
+              </div>
+              <div>
+                <label for="date">Fecha de la reserva</label>
+                <input type="date" id="date" name="date" />
+                <small class="error" id="errorDate"></small>
+              </div>
+            </div>
+
+            <div class="form-row two-columns">
+              <div>
+                <label for="people">Número de personas</label>
+                <select id="people" name="people">
+                  <option value="">Selecciona una opción</option>
+                  <option value="2">1 a 2 personas</option>
+                  <option value="4">3 a 4 personas</option>
+                  <option value="6">5 a 6 personas</option>
+                  <option value="8">Más de 6 personas</option>
+                </select>
+                <small class="error" id="errorPeople"></small>
+              </div>
+              <div>
+                <label for="occasion">Tipo de experiencia</label>
+                <select id="occasion" name="occasion">
+                  <option value="">Selecciona una opción</option>
+                  <option value="familiar">Reserva familiar</option>
+                  <option value="ejecutiva">Almuerzo ejecutivo</option>
+                  <option value="celebracion">Celebración especial</option>
+                  <option value="cena">Cena de autor</option>
+                </select>
+                <small class="error" id="errorOccasion"></small>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="message">Solicitud especial</label>
+              <textarea id="message" name="message" rows="4" placeholder="Cuéntanos si necesitas una mesa privada, menú especial o atención para un evento"></textarea>
+              <small class="error" id="errorMessage"></small>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Enviar solicitud</button>
+            <p class="form-success hidden" id="formSuccess">Tu solicitud de reserva fue enviada con éxito. Vamos a confirmar tu mesa pronto.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="ubicacion">
+      <div>
+        <strong>Mesa Antioqueña</strong>
+        <p>Cocina paisa de autor con una experiencia visual elegante, cálida y lista para portafolio profesional.</p>
+      </div>
+      <div>
+        <span>Ubicación</span>
+        <p>Medellín, Antioquia · Servicio en sala, reservas y atención para grupos.</p>
+      </div>
+      <div>
+        <span>Contacto</span>
+        <p>reservas@mesaantioquena.co · +57 300 123 4567</p>
+      </div>
+    </footer>
+  </div>
+
+  <dialog class="modal" id="detailModal">
+    <button class="modal__close" id="closeModal" aria-label="Cerrar detalle">×</button>
+    <div class="modal__content" id="modalContent"></div>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

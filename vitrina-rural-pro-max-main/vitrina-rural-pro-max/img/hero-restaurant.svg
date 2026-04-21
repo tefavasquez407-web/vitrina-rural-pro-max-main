@@ -1,0 +1,60 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="60" x2="1500" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3A2018"/>
+      <stop offset="0.48" stop-color="#1B100C"/>
+      <stop offset="1" stop-color="#0F0906"/>
+    </linearGradient>
+    <linearGradient id="warm" x1="600" y1="220" x2="1000" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F6D28B"/>
+      <stop offset="1" stop-color="#D77B39"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="30" flood-color="#000000" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" rx="56" fill="url(#bg)"/>
+  <circle cx="1380" cy="150" r="180" fill="#E08A47" fill-opacity="0.16"/>
+  <circle cx="260" cy="860" r="220" fill="#6F8C61" fill-opacity="0.16"/>
+  <circle cx="1240" cy="780" r="140" fill="#F2C66D" fill-opacity="0.12"/>
+
+  <g filter="url(#shadow)">
+    <rect x="120" y="120" width="1360" height="760" rx="48" fill="#251611" fill-opacity="0.72" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  </g>
+
+  <text x="180" y="205" fill="#FFF7EF" font-family="Cormorant Garamond, Georgia, serif" font-size="58" font-weight="700">Mesa Antioqueña</text>
+  <text x="180" y="258" fill="#D7C2B4" font-family="Manrope, Arial, sans-serif" font-size="24" letter-spacing="4">COCINA TÍPICA DE ANTIOQUIA</text>
+
+  <g transform="translate(800 490)" filter="url(#shadow)">
+    <circle r="270" fill="#FFF7EF" fill-opacity="0.06"/>
+    <circle r="230" fill="#F2C66D" fill-opacity="0.14"/>
+    <circle r="180" fill="#FFF7EF" fill-opacity="0.9"/>
+    <circle r="146" fill="#FFF2DF"/>
+
+    <ellipse cx="-45" cy="35" rx="115" ry="92" fill="#7C4A2E"/>
+    <ellipse cx="-110" cy="95" rx="70" ry="62" fill="#4A2A1A"/>
+    <circle cx="85" cy="-55" r="52" fill="#F2C66D"/>
+    <rect x="95" y="-8" width="120" height="28" rx="14" transform="rotate(18 95 -8)" fill="#D77B39"/>
+    <rect x="12" y="95" width="102" height="22" rx="11" transform="rotate(-12 12 95)" fill="#B75E2A"/>
+    <circle cx="-25" cy="-95" r="36" fill="#F8E2A3"/>
+    <path d="M-190 105C-150 75 -112 60 -52 60C1 60 52 74 92 98L67 142H-160L-190 105Z" fill="#8D5B33"/>
+    <rect x="-98" y="140" width="206" height="42" rx="21" fill="#5E3C28"/>
+  </g>
+
+  <g transform="translate(360 610)">
+    <rect width="170" height="54" rx="27" fill="#F2C66D"/>
+    <text x="85" y="34" text-anchor="middle" fill="#241209" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="800">Tradición</text>
+  </g>
+  <g transform="translate(560 610)">
+    <rect width="170" height="54" rx="27" fill="#E08A47"/>
+    <text x="85" y="34" text-anchor="middle" fill="#FFF7EF" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="800">Sabor</text>
+  </g>
+  <g transform="translate(760 610)">
+    <rect width="190" height="54" rx="27" fill="#6F8C61"/>
+    <text x="95" y="34" text-anchor="middle" fill="#FFF7EF" font-family="Manrope, Arial, sans-serif" font-size="18" font-weight="800">Presentación</text>
+  </g>
+
+  <text x="180" y="802" fill="#FFF7EF" font-family="Cormorant Garamond, Georgia, serif" font-size="62" font-weight="700">Bandeja paisa de la casa</text>
+  <text x="180" y="850" fill="#D7C2B4" font-family="Manrope, Arial, sans-serif" font-size="22">Fríjoles suaves, chicharrón crocante y una mesa servida con carácter.</text>
+</svg>
